@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-[#070d1a] text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glow-green {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.12);
+  }
+  .glow-red {
+    box-shadow: 0 0 20px rgba(244, 63, 94, 0.12);
+  }
+  .card {
+    @apply bg-[#0f1729] border border-[#1a2744] rounded-xl;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e3a5f;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2d5a8a;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1e3a5f #0b1120;
+}

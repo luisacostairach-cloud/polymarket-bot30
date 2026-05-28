@@ -1,0 +1,1364 @@
+[2026-05-23 03:40:10] [INFO] ══════════════════════════════════════
+[2026-05-23 03:40:10] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 03:40:10] [INFO]   POST  /api/start
+[2026-05-23 03:40:10] [INFO]   POST  /api/stop
+[2026-05-23 03:40:10] [INFO]   GET   /api/status
+[2026-05-23 03:40:10] [INFO]   GET   /api/positions
+[2026-05-23 03:40:10] [INFO]   GET   /api/trades
+[2026-05-23 03:40:10] [INFO]   GET   /api/risk
+[2026-05-23 03:40:10] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 03:40:10] [INFO] ══════════════════════════════════════
+[2026-05-23 04:11:18] [INFO] ══════════════════════════════════════
+[2026-05-23 04:11:18] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 04:11:18] [INFO]   POST  /api/start
+[2026-05-23 04:11:18] [INFO]   POST  /api/stop
+[2026-05-23 04:11:18] [INFO]   GET   /api/status
+[2026-05-23 04:11:18] [INFO]   GET   /api/positions
+[2026-05-23 04:11:18] [INFO]   GET   /api/trades
+[2026-05-23 04:11:18] [INFO]   GET   /api/risk
+[2026-05-23 04:11:18] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 04:11:18] [INFO] ══════════════════════════════════════
+[2026-05-23 04:31:45] [INFO] ══════════════════════════════════════
+[2026-05-23 04:31:45] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 04:31:45] [INFO]   POST  /api/start
+[2026-05-23 04:31:45] [INFO]   POST  /api/stop
+[2026-05-23 04:31:45] [INFO]   GET   /api/status
+[2026-05-23 04:31:45] [INFO]   GET   /api/positions
+[2026-05-23 04:31:45] [INFO]   GET   /api/trades
+[2026-05-23 04:31:45] [INFO]   GET   /api/risk
+[2026-05-23 04:31:45] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 04:31:45] [INFO] ══════════════════════════════════════
+[2026-05-23 04:40:25] [INFO] ══════════════════════════════════════
+[2026-05-23 04:40:25] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 04:40:25] [INFO]   POST  /api/start
+[2026-05-23 04:40:25] [INFO]   POST  /api/stop
+[2026-05-23 04:40:25] [INFO]   GET   /api/status
+[2026-05-23 04:40:25] [INFO]   GET   /api/positions
+[2026-05-23 04:40:25] [INFO]   GET   /api/trades
+[2026-05-23 04:40:25] [INFO]   GET   /api/risk
+[2026-05-23 04:40:25] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 04:40:25] [INFO] ══════════════════════════════════════
+[2026-05-23 04:43:08] [INFO] ══════════════════════════════════════
+[2026-05-23 04:43:08] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 04:43:08] [INFO]   POST  /api/start
+[2026-05-23 04:43:08] [INFO]   POST  /api/stop
+[2026-05-23 04:43:08] [INFO]   GET   /api/status
+[2026-05-23 04:43:08] [INFO]   GET   /api/positions
+[2026-05-23 04:43:08] [INFO]   GET   /api/trades
+[2026-05-23 04:43:08] [INFO]   GET   /api/risk
+[2026-05-23 04:43:08] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 04:43:08] [INFO] ══════════════════════════════════════
+[2026-05-23 05:29:08] [INFO] ══════════════════════════════════════
+[2026-05-23 05:29:08] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 05:29:08] [INFO]   POST  /api/start
+[2026-05-23 05:29:08] [INFO]   POST  /api/stop
+[2026-05-23 05:29:08] [INFO]   GET   /api/status
+[2026-05-23 05:29:08] [INFO]   GET   /api/positions
+[2026-05-23 05:29:08] [INFO]   GET   /api/trades
+[2026-05-23 05:29:08] [INFO]   GET   /api/risk
+[2026-05-23 05:29:08] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 05:29:08] [INFO] ══════════════════════════════════════
+[2026-05-23 14:10:39] [INFO] ══════════════════════════════════════
+[2026-05-23 14:10:39] [INFO]   Bot Engine API  →  port 3000
+[2026-05-23 14:10:39] [INFO]   POST  /api/start
+[2026-05-23 14:10:39] [INFO]   POST  /api/stop
+[2026-05-23 14:10:39] [INFO]   GET   /api/status
+[2026-05-23 14:10:39] [INFO]   GET   /api/positions
+[2026-05-23 14:10:39] [INFO]   GET   /api/trades
+[2026-05-23 14:10:39] [INFO]   GET   /api/risk
+[2026-05-23 14:10:39] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-23 14:10:39] [INFO] ══════════════════════════════════════
+[2026-05-25 17:24:54] [INFO] ══════════════════════════════════════
+[2026-05-25 17:24:54] [INFO]   Bot Engine API  →  port 3000
+[2026-05-25 17:24:54] [INFO]   POST  /api/start
+[2026-05-25 17:24:54] [INFO]   POST  /api/stop
+[2026-05-25 17:24:54] [INFO]   GET   /api/status
+[2026-05-25 17:24:54] [INFO]   GET   /api/positions
+[2026-05-25 17:24:54] [INFO]   GET   /api/trades
+[2026-05-25 17:24:54] [INFO]   GET   /api/risk
+[2026-05-25 17:24:54] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 17:24:54] [INFO] ══════════════════════════════════════
+[2026-05-25 19:03:17] [INFO] ══════════════════════════════════════
+[2026-05-25 19:03:17] [INFO]   Bot Engine API  →  port 3000
+[2026-05-25 19:03:17] [INFO]   POST  /api/start
+[2026-05-25 19:03:17] [INFO]   POST  /api/stop
+[2026-05-25 19:03:17] [INFO]   GET   /api/status
+[2026-05-25 19:03:17] [INFO]   GET   /api/positions
+[2026-05-25 19:03:17] [INFO]   GET   /api/trades
+[2026-05-25 19:03:17] [INFO]   GET   /api/risk
+[2026-05-25 19:03:17] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 19:03:17] [INFO] ══════════════════════════════════════
+[2026-05-25 23:08:31] [INFO] ══════════════════════════════════════
+[2026-05-25 23:08:31] [INFO]   Bot Engine API  →  port 3000
+[2026-05-25 23:08:31] [INFO]   POST  /api/start
+[2026-05-25 23:08:31] [INFO]   POST  /api/stop
+[2026-05-25 23:08:31] [INFO]   GET   /api/status
+[2026-05-25 23:08:31] [INFO]   GET   /api/positions
+[2026-05-25 23:08:31] [INFO]   GET   /api/trades
+[2026-05-25 23:08:31] [INFO]   GET   /api/risk
+[2026-05-25 23:08:31] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 23:08:31] [INFO] ══════════════════════════════════════
+[2026-05-25 23:10:10] [INFO] ══════════════════════════════════════
+[2026-05-25 23:10:10] [INFO]   Bot Engine API  →  port 3000
+[2026-05-25 23:10:10] [INFO]   POST  /api/start
+[2026-05-25 23:10:10] [INFO]   POST  /api/stop
+[2026-05-25 23:10:10] [INFO]   GET   /api/status
+[2026-05-25 23:10:10] [INFO]   GET   /api/positions
+[2026-05-25 23:10:10] [INFO]   GET   /api/trades
+[2026-05-25 23:10:10] [INFO]   GET   /api/risk
+[2026-05-25 23:10:10] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 23:10:10] [INFO] ══════════════════════════════════════
+[2026-05-25 23:15:35] [INFO] ══════════════════════════════════════
+[2026-05-25 23:15:35] [INFO]   Bot Engine API  →  port 4000
+[2026-05-25 23:15:35] [INFO]   POST  /api/start
+[2026-05-25 23:15:35] [INFO]   POST  /api/stop
+[2026-05-25 23:15:35] [INFO]   GET   /api/status
+[2026-05-25 23:15:35] [INFO]   GET   /api/positions
+[2026-05-25 23:15:35] [INFO]   GET   /api/trades
+[2026-05-25 23:15:35] [INFO]   GET   /api/risk
+[2026-05-25 23:15:35] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 23:15:35] [INFO] ══════════════════════════════════════
+[2026-05-25 23:16:20] [INFO] ══════════════════════════════════════
+[2026-05-25 23:16:20] [INFO]   Bot Engine API  →  port 4000
+[2026-05-25 23:16:20] [INFO]   POST  /api/start
+[2026-05-25 23:16:20] [INFO]   POST  /api/stop
+[2026-05-25 23:16:20] [INFO]   GET   /api/status
+[2026-05-25 23:16:20] [INFO]   GET   /api/positions
+[2026-05-25 23:16:20] [INFO]   GET   /api/trades
+[2026-05-25 23:16:20] [INFO]   GET   /api/risk
+[2026-05-25 23:16:20] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-25 23:16:20] [INFO] ══════════════════════════════════════
+[2026-05-25 23:17:57] [INFO] ══════════════════════════════════════════
+[2026-05-25 23:17:57] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-25 23:17:57] [INFO]   Bankroll : $1,000
+[2026-05-25 23:17:57] [INFO] ══════════════════════════════════════════
+[2026-05-25 23:17:57] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-25 23:17:58] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-25 23:17:58] [INFO] [Paper] Markets: 50
+[2026-05-25 23:18:53] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:19:53] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:20:53] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:21:53] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:22:09] [INFO] [Paper] Markets: 50
+[2026-05-25 23:22:54] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:23:54] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:24:54] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:25:54] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:26:19] [INFO] [Paper] Markets: 50
+[2026-05-25 23:26:54] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:27:54] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:28:55] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:29:55] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:30:30] [INFO] [Paper] Markets: 50
+[2026-05-25 23:30:55] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:31:55] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:32:55] [INFO] [Paper] cycle=180 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:33:55] [INFO] [Paper] cycle=192 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:34:40] [INFO] [Paper] Markets: 50
+[2026-05-25 23:34:56] [INFO] [Paper] cycle=204 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:35:56] [INFO] [Paper] cycle=216 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:36:56] [INFO] [Paper] cycle=228 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:37:56] [INFO] [Paper] cycle=240 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:38:51] [INFO] [Paper] Markets: 50
+[2026-05-25 23:38:56] [INFO] [Paper] cycle=252 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:39:56] [INFO] [Paper] cycle=264 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:40:56] [INFO] [Paper] cycle=276 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:41:56] [INFO] [Paper] cycle=288 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:42:56] [INFO] [Paper] cycle=300 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:43:02] [INFO] [Paper] Markets: 50
+[2026-05-25 23:43:57] [INFO] [Paper] cycle=312 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:44:57] [INFO] [Paper] cycle=324 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:45:57] [INFO] [Paper] cycle=336 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:46:57] [INFO] [Paper] cycle=348 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:47:12] [INFO] [Paper] Markets: 50
+[2026-05-25 23:47:57] [INFO] [Paper] cycle=360 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:48:57] [INFO] [Paper] cycle=372 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:49:58] [INFO] [Paper] cycle=384 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:50:58] [INFO] [Paper] cycle=396 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:51:23] [INFO] [Paper] Markets: 50
+[2026-05-25 23:51:58] [INFO] [Paper] cycle=408 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:52:58] [INFO] [Paper] cycle=420 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:53:58] [INFO] [Paper] cycle=432 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:54:58] [INFO] [Paper] cycle=444 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:55:34] [INFO] [Paper] Markets: 50
+[2026-05-25 23:55:59] [INFO] [Paper] cycle=456 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:56:59] [INFO] [Paper] cycle=468 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:57:59] [INFO] [Paper] cycle=480 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:58:59] [INFO] [Paper] cycle=492 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-25 23:59:44] [INFO] [Paper] Markets: 50
+[2026-05-25 23:59:59] [INFO] [Paper] cycle=504 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:00:01] [INFO] Daily P&L reset for new trading day
+[2026-05-26 00:00:59] [INFO] [Paper] cycle=516 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:01:59] [INFO] [Paper] cycle=528 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:02:59] [INFO] [Paper] cycle=540 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:03:55] [INFO] [Paper] Markets: 50
+[2026-05-26 00:04:00] [INFO] [Paper] cycle=552 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:05:00] [INFO] [Paper] cycle=564 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:06:00] [INFO] [Paper] cycle=576 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:07:00] [INFO] [Paper] cycle=588 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:08:00] [INFO] [Paper] cycle=600 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:08:05] [INFO] [Paper] Markets: 50
+[2026-05-26 00:09:00] [INFO] [Paper] cycle=612 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:10:00] [INFO] [Paper] cycle=624 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:11:00] [INFO] [Paper] cycle=636 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:12:01] [INFO] [Paper] cycle=648 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:12:16] [INFO] [Paper] Markets: 50
+[2026-05-26 00:13:01] [INFO] [Paper] cycle=660 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:14:01] [INFO] [Paper] cycle=672 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:15:01] [INFO] [Paper] cycle=684 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:16:01] [INFO] [Paper] cycle=696 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:16:26] [INFO] [Paper] Markets: 50
+[2026-05-26 00:17:01] [INFO] [Paper] cycle=708 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:18:02] [INFO] [Paper] cycle=720 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:19:02] [INFO] [Paper] cycle=732 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:20:02] [INFO] [Paper] cycle=744 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:20:37] [INFO] [Paper] Markets: 50
+[2026-05-26 00:21:02] [INFO] [Paper] cycle=756 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:22:02] [INFO] [Paper] cycle=768 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:23:02] [INFO] [Paper] cycle=780 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:24:02] [INFO] [Paper] cycle=792 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:24:48] [INFO] [Paper] Markets: 50
+[2026-05-26 00:25:03] [INFO] [Paper] cycle=804 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:26:03] [INFO] [Paper] cycle=816 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:27:03] [INFO] [Paper] cycle=828 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:28:03] [INFO] [Paper] cycle=840 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:28:58] [INFO] [Paper] Markets: 50
+[2026-05-26 00:29:03] [INFO] [Paper] cycle=852 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:30:03] [INFO] [Paper] cycle=864 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:31:03] [INFO] [Paper] cycle=876 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:32:04] [INFO] [Paper] cycle=888 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:33:04] [INFO] [Paper] cycle=900 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:33:09] [INFO] [Paper] Markets: 50
+[2026-05-26 00:34:04] [INFO] [Paper] cycle=912 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:35:04] [INFO] [Paper] cycle=924 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:36:04] [INFO] [Paper] cycle=936 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:37:04] [INFO] [Paper] cycle=948 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:37:19] [INFO] [Paper] Markets: 50
+[2026-05-26 00:38:04] [INFO] [Paper] cycle=960 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:39:05] [INFO] [Paper] cycle=972 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:40:05] [INFO] [Paper] cycle=984 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:41:05] [INFO] [Paper] cycle=996 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:41:30] [INFO] [Paper] Markets: 50
+[2026-05-26 00:42:05] [INFO] [Paper] cycle=1008 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:43:05] [INFO] [Paper] cycle=1020 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:44:05] [INFO] [Paper] cycle=1032 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:45:05] [INFO] [Paper] cycle=1044 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:45:41] [INFO] [Paper] Markets: 50
+[2026-05-26 00:46:06] [INFO] [Paper] cycle=1056 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:47:06] [INFO] [Paper] cycle=1068 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:48:06] [INFO] [Paper] cycle=1080 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:49:06] [INFO] [Paper] cycle=1092 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:49:51] [INFO] [Paper] Markets: 50
+[2026-05-26 00:50:06] [INFO] [Paper] cycle=1104 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:51:06] [INFO] [Paper] cycle=1116 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:52:06] [INFO] [Paper] cycle=1128 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:53:07] [INFO] [Paper] cycle=1140 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:54:02] [INFO] [Paper] Markets: 50
+[2026-05-26 00:54:07] [INFO] [Paper] cycle=1152 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:55:07] [INFO] [Paper] cycle=1164 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:56:07] [INFO] [Paper] cycle=1176 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:57:07] [INFO] [Paper] cycle=1188 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:58:07] [INFO] [Paper] cycle=1200 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 00:58:12] [INFO] [Paper] Markets: 50
+[2026-05-26 00:59:08] [INFO] [Paper] cycle=1212 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:00:08] [INFO] [Paper] cycle=1224 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:01:08] [INFO] [Paper] cycle=1236 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:02:08] [INFO] [Paper] cycle=1248 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:02:23] [INFO] [Paper] Markets: 50
+[2026-05-26 01:03:08] [INFO] [Paper] cycle=1260 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:04:08] [INFO] [Paper] cycle=1272 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:05:08] [INFO] [Paper] cycle=1284 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:06:08] [INFO] [Paper] cycle=1296 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:06:34] [INFO] [Paper] Markets: 50
+[2026-05-26 01:07:09] [INFO] [Paper] cycle=1308 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:08:09] [INFO] [Paper] cycle=1320 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:09:09] [INFO] [Paper] cycle=1332 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:10:09] [INFO] [Paper] cycle=1344 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:10:44] [INFO] [Paper] Markets: 50
+[2026-05-26 01:11:09] [INFO] [Paper] cycle=1356 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:12:09] [INFO] [Paper] cycle=1368 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:13:09] [INFO] [Paper] cycle=1380 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:14:09] [INFO] [Paper] cycle=1392 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:14:55] [INFO] [Paper] Markets: 50
+[2026-05-26 01:15:10] [INFO] [Paper] cycle=1404 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:16:10] [INFO] [Paper] cycle=1416 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:17:10] [INFO] [Paper] cycle=1428 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:18:10] [INFO] [Paper] cycle=1440 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:19:05] [INFO] [Paper] Markets: 50
+[2026-05-26 01:19:10] [INFO] [Paper] cycle=1452 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:20:11] [INFO] [Paper] cycle=1464 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:21:11] [INFO] [Paper] cycle=1476 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:22:11] [INFO] [Paper] cycle=1488 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:23:11] [INFO] [Paper] cycle=1500 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:23:16] [INFO] [Paper] Markets: 50
+[2026-05-26 01:24:11] [INFO] [Paper] cycle=1512 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:25:11] [INFO] [Paper] cycle=1524 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:26:11] [INFO] [Paper] cycle=1536 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:27:11] [INFO] [Paper] cycle=1548 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:27:30] [INFO] [Paper] Markets: 50
+[2026-05-26 01:28:15] [INFO] [Paper] cycle=1560 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:29:15] [INFO] [Paper] cycle=1572 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:30:15] [INFO] [Paper] cycle=1584 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:31:15] [INFO] [Paper] cycle=1596 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:31:41] [INFO] [Paper] Markets: 50
+[2026-05-26 01:32:16] [INFO] [Paper] cycle=1608 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:33:16] [INFO] [Paper] cycle=1620 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:44:11] [INFO] ══════════════════════════════════════
+[2026-05-26 01:44:11] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 01:44:11] [INFO]   POST  /api/start
+[2026-05-26 01:44:11] [INFO]   POST  /api/stop
+[2026-05-26 01:44:11] [INFO]   GET   /api/status
+[2026-05-26 01:44:11] [INFO]   GET   /api/positions
+[2026-05-26 01:44:11] [INFO]   GET   /api/trades
+[2026-05-26 01:44:11] [INFO]   GET   /api/risk
+[2026-05-26 01:44:11] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 01:44:11] [INFO] ══════════════════════════════════════
+[2026-05-26 01:44:21] [INFO] ══════════════════════════════════════════
+[2026-05-26 01:44:21] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 01:44:21] [INFO]   Bankroll : $1,000
+[2026-05-26 01:44:21] [INFO] ══════════════════════════════════════════
+[2026-05-26 01:44:21] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 01:44:25] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 01:44:25] [INFO] [Paper] Markets: 50
+[2026-05-26 01:45:20] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:46:20] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:47:20] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:48:20] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:48:37] [INFO] [Paper] Markets: 50
+[2026-05-26 01:49:22] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:50:22] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:51:22] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:52:22] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:52:49] [INFO] [Paper] Markets: 50
+[2026-05-26 01:53:24] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:54:24] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:55:24] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:56:24] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:57:04] [INFO] [Paper] Markets: 50
+[2026-05-26 01:57:29] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 01:58:29] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:13:19] [INFO] ══════════════════════════════════════
+[2026-05-26 02:13:19] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 02:13:19] [INFO]   POST  /api/start
+[2026-05-26 02:13:19] [INFO]   POST  /api/stop
+[2026-05-26 02:13:19] [INFO]   GET   /api/status
+[2026-05-26 02:13:19] [INFO]   GET   /api/positions
+[2026-05-26 02:13:19] [INFO]   GET   /api/trades
+[2026-05-26 02:13:19] [INFO]   GET   /api/risk
+[2026-05-26 02:13:19] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 02:13:19] [INFO] ══════════════════════════════════════
+[2026-05-26 02:14:06] [INFO] ══════════════════════════════════════════
+[2026-05-26 02:14:06] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 02:14:06] [INFO]   Bankroll : $1,000
+[2026-05-26 02:14:06] [INFO] ══════════════════════════════════════════
+[2026-05-26 02:14:06] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 02:14:07] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 02:14:07] [INFO] [Paper] Markets: 50
+[2026-05-26 02:15:02] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:16:03] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:17:03] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:18:03] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:18:28] [ERROR] [Paper] Market refresh failed  {"error":"timeout of 10000ms exceeded"}
+[2026-05-26 02:19:13] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:20:13] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:21:13] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:22:13] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:22:38] [INFO] [Paper] Markets: 50
+[2026-05-26 02:23:13] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:24:14] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:25:14] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:26:14] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 02:26:49] [INFO] [Paper] Markets: 50
+[2026-05-26 02:27:13] [INFO] ══════════════════════════════════════════════
+[2026-05-26 02:27:13] [INFO]   PAPER TRADING — SESSION SUMMARY
+[2026-05-26 02:27:13] [INFO] ══════════════════════════════════════════════
+[2026-05-26 02:27:13] [INFO]   Starting bankroll : $1000.00
+[2026-05-26 02:27:13] [INFO]   Final bankroll    : $1000.00
+[2026-05-26 02:27:13] [INFO]   Total P&L         : +$0.00
+[2026-05-26 02:27:13] [INFO]   ROI               : 0.00%
+[2026-05-26 02:27:13] [INFO]   Max drawdown      : 0.00%
+[2026-05-26 02:27:13] [INFO]   Trades            : 0  (W:0 L:0)  WR:—%
+[2026-05-26 02:27:13] [INFO]   Avg win           : —
+[2026-05-26 02:27:13] [INFO]   Avg loss          : —
+[2026-05-26 02:27:13] [INFO]   Strategy breakdown:
+[2026-05-26 02:27:13] [INFO] ══════════════════════════════════════════════
+[2026-05-26 02:27:13] [INFO]   Session saved → C:\Users\artur\OneDrive\Escritorio\Bot_50\bot-engine\logs\paper-1779780433455.json
+[2026-05-26 12:05:23] [INFO] ══════════════════════════════════════
+[2026-05-26 12:05:23] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 12:05:23] [INFO]   POST  /api/start
+[2026-05-26 12:05:23] [INFO]   POST  /api/stop
+[2026-05-26 12:05:23] [INFO]   GET   /api/status
+[2026-05-26 12:05:23] [INFO]   GET   /api/positions
+[2026-05-26 12:05:23] [INFO]   GET   /api/trades
+[2026-05-26 12:05:23] [INFO]   GET   /api/risk
+[2026-05-26 12:05:23] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 12:05:23] [INFO] ══════════════════════════════════════
+[2026-05-26 12:06:03] [INFO] ══════════════════════════════════════════
+[2026-05-26 12:06:03] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 12:06:03] [INFO]   Bankroll : $1,000
+[2026-05-26 12:06:03] [INFO] ══════════════════════════════════════════
+[2026-05-26 12:06:04] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 12:06:04] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 12:06:04] [INFO] [Paper] Markets: 50
+[2026-05-26 12:06:59] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:07:59] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:09:00] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:10:00] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:10:20] [INFO] [Paper] Markets: 50
+[2026-05-26 12:11:05] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:12:05] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:13:05] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:14:05] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:14:36] [INFO] [Paper] Markets: 50
+[2026-05-26 12:15:11] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:16:11] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:17:11] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:18:11] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:18:47] [INFO] [Paper] Markets: 50
+[2026-05-26 12:19:12] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:20:12] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:21:12] [INFO] [Paper] cycle=180 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:22:12] [INFO] [Paper] cycle=192 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:22:57] [INFO] [Paper] Markets: 50
+[2026-05-26 12:23:12] [INFO] [Paper] cycle=204 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:24:12] [INFO] [Paper] cycle=216 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:25:12] [INFO] [Paper] cycle=228 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:26:13] [INFO] [Paper] cycle=240 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:27:08] [INFO] [Paper] Markets: 50
+[2026-05-26 12:27:13] [INFO] [Paper] cycle=252 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:28:13] [INFO] [Paper] cycle=264 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:29:13] [INFO] [Paper] cycle=276 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:30:13] [INFO] [Paper] cycle=288 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:31:13] [INFO] [Paper] cycle=300 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:31:19] [INFO] [Paper] Markets: 50
+[2026-05-26 12:32:14] [INFO] [Paper] cycle=312 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:33:14] [INFO] [Paper] cycle=324 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:34:14] [INFO] [Paper] cycle=336 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:35:14] [INFO] [Paper] cycle=348 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:35:29] [INFO] [Paper] Markets: 50
+[2026-05-26 12:36:14] [INFO] [Paper] cycle=360 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:37:14] [INFO] [Paper] cycle=372 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:38:15] [INFO] [Paper] cycle=384 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:39:15] [INFO] [Paper] cycle=396 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:39:40] [INFO] [Paper] Markets: 50
+[2026-05-26 12:40:15] [INFO] [Paper] cycle=408 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:41:15] [INFO] [Paper] cycle=420 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:42:15] [INFO] [Paper] cycle=432 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:43:15] [INFO] [Paper] cycle=444 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:43:51] [INFO] [Paper] Markets: 50
+[2026-05-26 12:44:16] [INFO] [Paper] cycle=456 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:45:16] [INFO] [Paper] cycle=468 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:46:16] [INFO] [Paper] cycle=480 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:47:16] [INFO] [Paper] cycle=492 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:48:01] [INFO] [Paper] Markets: 50
+[2026-05-26 12:48:16] [INFO] [Paper] cycle=504 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:49:16] [INFO] [Paper] cycle=516 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:50:16] [INFO] [Paper] cycle=528 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:51:17] [INFO] [Paper] cycle=540 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:52:12] [INFO] [Paper] Markets: 50
+[2026-05-26 12:52:17] [INFO] [Paper] cycle=552 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:53:17] [INFO] [Paper] cycle=564 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:54:17] [INFO] [Paper] cycle=576 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:55:17] [INFO] [Paper] cycle=588 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:56:17] [INFO] [Paper] cycle=600 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:56:22] [INFO] [Paper] Markets: 50
+[2026-05-26 12:57:18] [INFO] [Paper] cycle=612 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:58:18] [INFO] [Paper] cycle=624 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 12:59:18] [INFO] [Paper] cycle=636 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:00:18] [INFO] [Paper] cycle=648 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:00:33] [INFO] [Paper] Markets: 50
+[2026-05-26 13:01:18] [INFO] [Paper] cycle=660 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:02:18] [INFO] [Paper] cycle=672 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:03:18] [INFO] [Paper] cycle=684 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:04:19] [INFO] [Paper] cycle=696 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:04:44] [INFO] [Paper] Markets: 50
+[2026-05-26 13:05:19] [INFO] [Paper] cycle=708 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:06:19] [INFO] [Paper] cycle=720 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:07:19] [INFO] [Paper] cycle=732 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:08:19] [INFO] [Paper] cycle=744 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:08:54] [INFO] [Paper] Markets: 50
+[2026-05-26 13:09:19] [INFO] [Paper] cycle=756 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:10:20] [INFO] [Paper] cycle=768 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:11:20] [INFO] [Paper] cycle=780 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:12:20] [INFO] [Paper] cycle=792 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:13:05] [INFO] [Paper] Markets: 50
+[2026-05-26 13:13:20] [INFO] [Paper] cycle=804 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:14:20] [INFO] [Paper] cycle=816 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:15:20] [INFO] [Paper] cycle=828 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:16:20] [INFO] [Paper] cycle=840 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:17:16] [INFO] [Paper] Markets: 50
+[2026-05-26 13:17:21] [INFO] [Paper] cycle=852 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:18:21] [INFO] [Paper] cycle=864 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:19:21] [INFO] [Paper] cycle=876 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:20:21] [INFO] [Paper] cycle=888 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:21:21] [INFO] [Paper] cycle=900 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:21:26] [INFO] [Paper] Markets: 50
+[2026-05-26 13:22:21] [INFO] [Paper] cycle=912 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:23:21] [INFO] [Paper] cycle=924 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:24:22] [INFO] [Paper] cycle=936 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:25:22] [INFO] [Paper] cycle=948 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:25:37] [INFO] [Paper] Markets: 50
+[2026-05-26 13:26:22] [INFO] [Paper] cycle=960 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:27:22] [INFO] [Paper] cycle=972 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:28:22] [INFO] [Paper] cycle=984 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:29:22] [INFO] [Paper] cycle=996 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:29:48] [INFO] [Paper] Markets: 50
+[2026-05-26 13:30:23] [INFO] [Paper] cycle=1008 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:31:23] [INFO] [Paper] cycle=1020 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:32:23] [INFO] [Paper] cycle=1032 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:33:23] [INFO] [Paper] cycle=1044 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:33:58] [INFO] [Paper] Markets: 50
+[2026-05-26 13:34:23] [INFO] [Paper] cycle=1056 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:35:23] [INFO] [Paper] cycle=1068 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:36:24] [INFO] [Paper] cycle=1080 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:37:24] [INFO] [Paper] cycle=1092 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:38:09] [INFO] [Paper] Markets: 50
+[2026-05-26 13:38:24] [INFO] [Paper] cycle=1104 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:39:24] [INFO] [Paper] cycle=1116 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:40:24] [INFO] [Paper] cycle=1128 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:41:24] [INFO] [Paper] cycle=1140 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:42:20] [INFO] [Paper] Markets: 50
+[2026-05-26 13:42:25] [INFO] [Paper] cycle=1152 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:43:25] [INFO] [Paper] cycle=1164 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:44:25] [INFO] [Paper] cycle=1176 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:45:25] [INFO] [Paper] cycle=1188 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:46:25] [INFO] [Paper] cycle=1200 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:46:30] [INFO] [Paper] Markets: 50
+[2026-05-26 13:47:25] [INFO] [Paper] cycle=1212 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:48:25] [INFO] [Paper] cycle=1224 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:49:25] [INFO] [Paper] cycle=1236 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:50:26] [INFO] [Paper] cycle=1248 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:50:41] [INFO] [Paper] Markets: 50
+[2026-05-26 13:51:26] [INFO] [Paper] cycle=1260 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:52:26] [INFO] [Paper] cycle=1272 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:53:26] [INFO] [Paper] cycle=1284 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:54:26] [INFO] [Paper] cycle=1296 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:54:51] [INFO] [Paper] Markets: 50
+[2026-05-26 13:55:26] [INFO] [Paper] cycle=1308 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:56:27] [INFO] [Paper] cycle=1320 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:57:27] [INFO] [Paper] cycle=1332 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:58:27] [INFO] [Paper] cycle=1344 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 13:59:02] [INFO] [Paper] Markets: 50
+[2026-05-26 13:59:27] [INFO] [Paper] cycle=1356 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:00:27] [INFO] [Paper] cycle=1368 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:01:27] [INFO] [Paper] cycle=1380 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:02:27] [INFO] [Paper] cycle=1392 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:03:13] [INFO] [Paper] Markets: 50
+[2026-05-26 14:03:28] [INFO] [Paper] cycle=1404 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:04:28] [INFO] [Paper] cycle=1416 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:05:28] [INFO] [Paper] cycle=1428 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:06:28] [INFO] [Paper] cycle=1440 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:07:23] [INFO] [Paper] Markets: 50
+[2026-05-26 14:07:28] [INFO] [Paper] cycle=1452 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:08:28] [INFO] [Paper] cycle=1464 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:09:28] [INFO] [Paper] cycle=1476 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:10:29] [INFO] [Paper] cycle=1488 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:11:29] [INFO] [Paper] cycle=1500 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:11:34] [INFO] [Paper] Markets: 50
+[2026-05-26 14:12:29] [INFO] [Paper] cycle=1512 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:13:29] [INFO] [Paper] cycle=1524 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:14:29] [INFO] [Paper] cycle=1536 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:15:29] [INFO] [Paper] cycle=1548 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:15:44] [INFO] [Paper] Markets: 50
+[2026-05-26 14:16:29] [INFO] [Paper] cycle=1560 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:17:30] [INFO] [Paper] cycle=1572 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:18:30] [INFO] [Paper] cycle=1584 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:19:30] [INFO] [Paper] cycle=1596 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:19:55] [INFO] [Paper] Markets: 50
+[2026-05-26 14:20:30] [INFO] [Paper] cycle=1608 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:21:30] [INFO] [Paper] cycle=1620 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:22:30] [INFO] [Paper] cycle=1632 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:23:31] [INFO] [Paper] cycle=1644 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:24:06] [INFO] [Paper] Markets: 50
+[2026-05-26 14:24:31] [INFO] [Paper] cycle=1656 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:25:31] [INFO] [Paper] cycle=1668 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:26:31] [INFO] [Paper] cycle=1680 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:27:31] [INFO] [Paper] cycle=1692 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:28:16] [INFO] [Paper] Markets: 50
+[2026-05-26 14:28:31] [INFO] [Paper] cycle=1704 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:29:32] [INFO] [Paper] cycle=1716 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:30:32] [INFO] [Paper] cycle=1728 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:31:32] [INFO] [Paper] cycle=1740 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:32:27] [INFO] [Paper] Markets: 50
+[2026-05-26 14:32:32] [INFO] [Paper] cycle=1752 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:33:32] [INFO] [Paper] cycle=1764 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:34:32] [INFO] [Paper] cycle=1776 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:35:32] [INFO] [Paper] cycle=1788 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:36:32] [INFO] [Paper] cycle=1800 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:36:38] [INFO] [Paper] Markets: 50
+[2026-05-26 14:37:33] [INFO] [Paper] cycle=1812 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:38:33] [INFO] [Paper] cycle=1824 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:39:33] [INFO] [Paper] cycle=1836 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:40:33] [INFO] [Paper] cycle=1848 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:40:48] [INFO] [Paper] Markets: 50
+[2026-05-26 14:41:33] [INFO] [Paper] cycle=1860 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:42:33] [INFO] [Paper] cycle=1872 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:43:33] [INFO] [Paper] cycle=1884 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:44:34] [INFO] [Paper] cycle=1896 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:44:59] [INFO] [Paper] Markets: 50
+[2026-05-26 14:45:34] [INFO] [Paper] cycle=1908 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:46:34] [INFO] [Paper] cycle=1920 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:47:34] [INFO] [Paper] cycle=1932 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:48:34] [INFO] [Paper] cycle=1944 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:49:09] [INFO] [Paper] Markets: 50
+[2026-05-26 14:49:34] [INFO] [Paper] cycle=1956 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:50:35] [INFO] [Paper] cycle=1968 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:51:35] [INFO] [Paper] cycle=1980 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:52:35] [INFO] [Paper] cycle=1992 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:53:20] [INFO] [Paper] Markets: 50
+[2026-05-26 14:53:35] [INFO] [Paper] cycle=2004 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:54:35] [INFO] [Paper] cycle=2016 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:55:35] [INFO] [Paper] cycle=2028 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:56:35] [INFO] [Paper] cycle=2040 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:57:31] [INFO] [Paper] Markets: 50
+[2026-05-26 14:57:36] [INFO] [Paper] cycle=2052 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:58:36] [INFO] [Paper] cycle=2064 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 14:59:36] [INFO] [Paper] cycle=2076 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:00:36] [INFO] [Paper] cycle=2088 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:01:36] [INFO] [Paper] cycle=2100 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:01:41] [INFO] [Paper] Markets: 50
+[2026-05-26 15:02:36] [INFO] [Paper] cycle=2112 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:03:37] [INFO] [Paper] cycle=2124 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:04:37] [INFO] [Paper] cycle=2136 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:05:37] [INFO] [Paper] cycle=2148 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:05:52] [INFO] [Paper] Markets: 50
+[2026-05-26 15:06:37] [INFO] [Paper] cycle=2160 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:07:37] [INFO] [Paper] cycle=2172 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:08:37] [INFO] [Paper] cycle=2184 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:09:37] [INFO] [Paper] cycle=2196 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:10:03] [INFO] [Paper] Markets: 50
+[2026-05-26 15:10:38] [INFO] [Paper] cycle=2208 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:11:38] [INFO] [Paper] cycle=2220 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:12:38] [INFO] [Paper] cycle=2232 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:13:38] [INFO] [Paper] cycle=2244 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:14:13] [INFO] [Paper] Markets: 50
+[2026-05-26 15:14:38] [INFO] [Paper] cycle=2256 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:15:38] [INFO] [Paper] cycle=2268 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:16:39] [INFO] [Paper] cycle=2280 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:17:39] [INFO] [Paper] cycle=2292 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:18:24] [INFO] [Paper] Markets: 50
+[2026-05-26 15:18:39] [INFO] [Paper] cycle=2304 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:19:39] [INFO] [Paper] cycle=2316 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:20:39] [INFO] [Paper] cycle=2328 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:21:39] [INFO] [Paper] cycle=2340 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:22:35] [INFO] [Paper] Markets: 50
+[2026-05-26 15:22:40] [INFO] [Paper] cycle=2352 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:23:40] [INFO] [Paper] cycle=2364 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:24:40] [INFO] [Paper] cycle=2376 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:25:40] [INFO] [Paper] cycle=2388 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:26:40] [INFO] [Paper] cycle=2400 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:26:45] [INFO] [Paper] Markets: 50
+[2026-05-26 15:27:40] [INFO] [Paper] cycle=2412 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:28:40] [INFO] [Paper] cycle=2424 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:29:41] [INFO] [Paper] cycle=2436 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:30:41] [INFO] [Paper] cycle=2448 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:30:56] [INFO] [Paper] Markets: 50
+[2026-05-26 15:31:41] [INFO] [Paper] cycle=2460 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:32:41] [INFO] [Paper] cycle=2472 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:33:41] [INFO] [Paper] cycle=2484 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:34:41] [INFO] [Paper] cycle=2496 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:35:07] [INFO] [Paper] Markets: 50
+[2026-05-26 15:35:42] [INFO] [Paper] cycle=2508 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:36:42] [INFO] [Paper] cycle=2520 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:37:42] [INFO] [Paper] cycle=2532 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:38:42] [INFO] [Paper] cycle=2544 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:39:17] [INFO] [Paper] Markets: 50
+[2026-05-26 15:39:42] [INFO] [Paper] cycle=2556 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:40:42] [INFO] [Paper] cycle=2568 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:41:42] [INFO] [Paper] cycle=2580 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:42:43] [INFO] [Paper] cycle=2592 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:43:28] [INFO] [Paper] Markets: 50
+[2026-05-26 15:43:43] [INFO] [Paper] cycle=2604 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:44:43] [INFO] [Paper] cycle=2616 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:45:43] [INFO] [Paper] cycle=2628 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:46:43] [INFO] [Paper] cycle=2640 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:47:38] [INFO] [Paper] Markets: 50
+[2026-05-26 15:47:43] [INFO] [Paper] cycle=2652 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:48:43] [INFO] [Paper] cycle=2664 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:49:44] [INFO] [Paper] cycle=2676 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:50:44] [INFO] [Paper] cycle=2688 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:51:44] [INFO] [Paper] cycle=2700 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:51:49] [INFO] [Paper] Markets: 50
+[2026-05-26 15:52:44] [INFO] [Paper] cycle=2712 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:53:44] [INFO] [Paper] cycle=2724 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:54:44] [INFO] [Paper] cycle=2736 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:55:44] [INFO] [Paper] cycle=2748 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:56:00] [INFO] [Paper] Markets: 50
+[2026-05-26 15:56:45] [INFO] [Paper] cycle=2760 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:57:45] [INFO] [Paper] cycle=2772 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:58:45] [INFO] [Paper] cycle=2784 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 15:59:45] [INFO] [Paper] cycle=2796 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:00:10] [INFO] [Paper] Markets: 50
+[2026-05-26 16:00:45] [INFO] [Paper] cycle=2808 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:01:45] [INFO] [Paper] cycle=2820 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:02:45] [INFO] [Paper] cycle=2832 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:03:45] [INFO] [Paper] cycle=2844 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:04:21] [INFO] [Paper] Markets: 50
+[2026-05-26 16:04:46] [INFO] [Paper] cycle=2856 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:05:46] [INFO] [Paper] cycle=2868 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:06:46] [INFO] [Paper] cycle=2880 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:07:46] [INFO] [Paper] cycle=2892 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:08:31] [INFO] [Paper] Markets: 50
+[2026-05-26 16:08:46] [INFO] [Paper] cycle=2904 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:09:46] [INFO] [Paper] cycle=2916 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:10:47] [INFO] [Paper] cycle=2928 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:11:47] [INFO] [Paper] cycle=2940 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:17:48] [INFO] ══════════════════════════════════════
+[2026-05-26 16:17:48] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 16:17:48] [INFO]   POST  /api/start
+[2026-05-26 16:17:48] [INFO]   POST  /api/stop
+[2026-05-26 16:17:48] [INFO]   GET   /api/status
+[2026-05-26 16:17:48] [INFO]   GET   /api/positions
+[2026-05-26 16:17:48] [INFO]   GET   /api/trades
+[2026-05-26 16:17:48] [INFO]   GET   /api/risk
+[2026-05-26 16:17:48] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 16:17:48] [INFO] ══════════════════════════════════════
+[2026-05-26 16:19:47] [INFO] ══════════════════════════════════════
+[2026-05-26 16:19:47] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 16:19:47] [INFO]   POST  /api/start
+[2026-05-26 16:19:47] [INFO]   POST  /api/stop
+[2026-05-26 16:19:47] [INFO]   GET   /api/status
+[2026-05-26 16:19:47] [INFO]   GET   /api/positions
+[2026-05-26 16:19:47] [INFO]   GET   /api/trades
+[2026-05-26 16:19:47] [INFO]   GET   /api/risk
+[2026-05-26 16:19:47] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 16:19:47] [INFO] ══════════════════════════════════════
+[2026-05-26 16:20:32] [INFO] ══════════════════════════════════════════
+[2026-05-26 16:20:32] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 16:20:32] [INFO]   Bankroll : $1,000
+[2026-05-26 16:20:32] [INFO] ══════════════════════════════════════════
+[2026-05-26 16:20:33] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 16:20:33] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 16:20:33] [INFO] [Paper] Markets: 50
+[2026-05-26 16:21:28] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:22:28] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:23:28] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:24:28] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:24:44] [INFO] [Paper] Markets: 50
+[2026-05-26 16:25:29] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:26:29] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:27:29] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:28:29] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:28:54] [INFO] [Paper] Markets: 50
+[2026-05-26 16:29:29] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:30:29] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:31:30] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:32:30] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:33:05] [INFO] [Paper] Markets: 50
+[2026-05-26 16:33:30] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:34:30] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:35:30] [INFO] [Paper] cycle=180 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:36:30] [INFO] [Paper] cycle=192 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:37:16] [INFO] [Paper] Markets: 50
+[2026-05-26 16:37:31] [INFO] [Paper] cycle=204 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:38:31] [INFO] [Paper] cycle=216 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:39:31] [INFO] [Paper] cycle=228 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:40:31] [INFO] [Paper] cycle=240 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:41:26] [INFO] [Paper] Markets: 50
+[2026-05-26 16:41:31] [INFO] [Paper] cycle=252 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:42:31] [INFO] [Paper] cycle=264 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:43:31] [INFO] [Paper] cycle=276 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:44:31] [INFO] [Paper] cycle=288 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:45:32] [INFO] [Paper] cycle=300 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:45:37] [INFO] [Paper] Markets: 50
+[2026-05-26 16:46:32] [INFO] [Paper] cycle=312 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:47:32] [INFO] [Paper] cycle=324 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:48:32] [INFO] [Paper] cycle=336 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:49:32] [INFO] [Paper] cycle=348 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:49:50] [INFO] [Paper] Markets: 50
+[2026-05-26 16:50:35] [INFO] [Paper] cycle=360 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:51:35] [INFO] [Paper] cycle=372 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:52:35] [INFO] [Paper] cycle=384 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:53:35] [INFO] [Paper] cycle=396 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:54:00] [INFO] [Paper] Markets: 50
+[2026-05-26 16:54:35] [INFO] [Paper] cycle=408 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:55:35] [INFO] [Paper] cycle=420 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:56:36] [INFO] [Paper] cycle=432 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:57:36] [INFO] [Paper] cycle=444 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:58:11] [INFO] [Paper] Markets: 50
+[2026-05-26 16:58:36] [INFO] [Paper] cycle=456 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 16:59:36] [INFO] [Paper] cycle=468 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:00:36] [INFO] [Paper] cycle=480 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:01:36] [INFO] [Paper] cycle=492 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:02:22] [INFO] [Paper] Markets: 50
+[2026-05-26 17:02:37] [INFO] [Paper] cycle=504 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:03:37] [INFO] [Paper] cycle=516 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:04:37] [INFO] [Paper] cycle=528 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:05:37] [INFO] [Paper] cycle=540 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:06:32] [INFO] [Paper] Markets: 50
+[2026-05-26 17:06:37] [INFO] [Paper] cycle=552 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:07:37] [INFO] [Paper] cycle=564 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:08:37] [INFO] [Paper] cycle=576 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 17:08:46] [INFO] ══════════════════════════════
+[2026-05-26 17:08:46] [INFO]   Bot Engine Starting
+[2026-05-26 17:08:46] [INFO] ══════════════════════════════
+[2026-05-26 17:08:46] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 17:08:46] [INFO] Trading loop active
+[2026-05-26 17:08:46] [INFO] Bot started  {"strategies":["convergence","momentum","meanReversion"],"pollMs":5000}
+[2026-05-26 17:08:47] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:09:15] [INFO] ══════════════════════════════════════════════
+[2026-05-26 17:09:15] [INFO]   PAPER TRADING — SESSION SUMMARY
+[2026-05-26 17:09:15] [INFO] ══════════════════════════════════════════════
+[2026-05-26 17:09:15] [INFO]   Starting bankroll : $1000.00
+[2026-05-26 17:09:15] [INFO]   Final bankroll    : $1000.00
+[2026-05-26 17:09:15] [INFO]   Total P&L         : +$0.00
+[2026-05-26 17:09:15] [INFO]   ROI               : 0.00%
+[2026-05-26 17:09:15] [INFO]   Max drawdown      : 0.00%
+[2026-05-26 17:09:15] [INFO]   Trades            : 0  (W:0 L:0)  WR:—%
+[2026-05-26 17:09:15] [INFO]   Avg win           : —
+[2026-05-26 17:09:15] [INFO]   Avg loss          : —
+[2026-05-26 17:09:15] [INFO]   Strategy breakdown:
+[2026-05-26 17:09:15] [INFO] ══════════════════════════════════════════════
+[2026-05-26 17:09:15] [INFO]   Session saved → C:\Users\artur\OneDrive\Escritorio\Bot_50\bot-engine\logs\paper-1779833355636.json
+[2026-05-26 17:09:42] [INFO] Status — cycle 12  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:10:42] [INFO] Status — cycle 24  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:11:42] [INFO] Status — cycle 36  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:12:42] [INFO] Status — cycle 48  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:12:57] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:13:42] [INFO] Status — cycle 60  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:14:42] [INFO] Status — cycle 72  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:15:42] [INFO] Status — cycle 84  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:16:43] [INFO] Status — cycle 96  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:17:08] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:17:43] [INFO] Status — cycle 108  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:18:43] [INFO] Status — cycle 120  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:19:43] [INFO] Status — cycle 132  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:20:43] [INFO] Status — cycle 144  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:21:19] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:21:44] [INFO] Status — cycle 156  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:22:44] [INFO] Status — cycle 168  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:23:44] [INFO] Status — cycle 180  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:24:44] [INFO] Status — cycle 192  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:25:29] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:25:44] [INFO] Status — cycle 204  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:26:44] [INFO] Status — cycle 216  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:27:44] [INFO] Status — cycle 228  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:28:45] [INFO] Status — cycle 240  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:29:40] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:29:45] [INFO] Status — cycle 252  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:30:45] [INFO] Status — cycle 264  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:31:45] [INFO] Status — cycle 276  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:32:45] [INFO] Status — cycle 288  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:33:45] [INFO] Status — cycle 300  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:33:51] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:34:46] [INFO] Status — cycle 312  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:35:46] [INFO] Status — cycle 324  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:36:46] [INFO] Status — cycle 336  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:37:46] [INFO] Status — cycle 348  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:38:01] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:38:46] [INFO] Status — cycle 360  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:39:46] [INFO] Status — cycle 372  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:40:46] [INFO] Status — cycle 384  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:41:46] [INFO] Status — cycle 396  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:42:12] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:42:47] [INFO] Status — cycle 408  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:43:47] [INFO] Status — cycle 420  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:44:47] [INFO] Status — cycle 432  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:45:47] [INFO] Status — cycle 444  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:46:22] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:46:47] [INFO] Status — cycle 456  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:47:47] [INFO] Status — cycle 468  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:48:48] [INFO] Status — cycle 480  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:49:48] [INFO] Status — cycle 492  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:50:33] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:50:48] [INFO] Status — cycle 504  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:51:48] [INFO] Status — cycle 516  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:52:48] [INFO] Status — cycle 528  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:53:48] [INFO] Status — cycle 540  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:54:44] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:54:49] [INFO] Status — cycle 552  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:55:49] [INFO] Status — cycle 564  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:56:49] [INFO] Status — cycle 576  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:57:49] [INFO] Status — cycle 588  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:58:49] [INFO] Status — cycle 600  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 17:58:54] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 17:59:49] [INFO] Status — cycle 612  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:00:49] [INFO] Status — cycle 624  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:01:49] [INFO] Status — cycle 636  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:02:49] [INFO] Status — cycle 648  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:03:05] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:03:50] [INFO] Status — cycle 660  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:04:50] [INFO] Status — cycle 672  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:05:50] [INFO] Status — cycle 684  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:06:50] [INFO] Status — cycle 696  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:07:15] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:07:50] [INFO] Status — cycle 708  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:08:50] [INFO] Status — cycle 720  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:09:50] [INFO] Status — cycle 732  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:10:51] [INFO] Status — cycle 744  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:11:26] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:11:51] [INFO] Status — cycle 756  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:12:51] [INFO] Status — cycle 768  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:13:51] [INFO] Status — cycle 780  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:14:51] [INFO] Status — cycle 792  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:15:37] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:15:52] [INFO] Status — cycle 804  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:16:52] [INFO] Status — cycle 816  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:17:52] [INFO] Status — cycle 828  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:18:52] [INFO] Status — cycle 840  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:19:47] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:19:52] [INFO] Status — cycle 852  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:20:52] [INFO] Status — cycle 864  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:21:53] [INFO] Status — cycle 876  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:22:53] [INFO] Status — cycle 888  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:23:53] [INFO] Status — cycle 900  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:23:58] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:24:53] [INFO] Status — cycle 912  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:25:53] [INFO] Status — cycle 924  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:26:53] [INFO] Status — cycle 936  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:27:53] [INFO] Status — cycle 948  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:28:09] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:28:54] [INFO] Status — cycle 960  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:29:54] [INFO] Status — cycle 972  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:30:54] [INFO] Status — cycle 984  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:31:54] [INFO] Status — cycle 996  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:32:19] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:32:54] [INFO] Status — cycle 1008  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:33:54] [INFO] Status — cycle 1020  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:34:54] [INFO] Status — cycle 1032  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:35:54] [INFO] Status — cycle 1044  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:36:30] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:36:55] [INFO] Status — cycle 1056  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:37:55] [INFO] Status — cycle 1068  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:38:55] [INFO] Status — cycle 1080  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:39:55] [INFO] Status — cycle 1092  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:40:40] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:40:55] [INFO] Status — cycle 1104  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:41:55] [INFO] Status — cycle 1116  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:42:56] [INFO] Status — cycle 1128  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:43:56] [INFO] Status — cycle 1140  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:44:51] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:44:56] [INFO] Status — cycle 1152  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:45:56] [INFO] Status — cycle 1164  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:46:56] [INFO] Status — cycle 1176  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:47:56] [INFO] Status — cycle 1188  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:48:57] [INFO] Status — cycle 1200  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:49:02] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:49:57] [INFO] Status — cycle 1212  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:50:57] [INFO] Status — cycle 1224  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:51:57] [INFO] Status — cycle 1236  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:52:57] [INFO] Status — cycle 1248  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:53:12] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:53:57] [INFO] Status — cycle 1260  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:54:58] [INFO] Status — cycle 1272  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:55:58] [INFO] Status — cycle 1284  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:56:58] [INFO] Status — cycle 1296  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:57:23] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 18:57:58] [INFO] Status — cycle 1308  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:58:58] [INFO] Status — cycle 1320  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 18:59:58] [INFO] Status — cycle 1332  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 19:00:58] [INFO] Status — cycle 1344  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 19:01:34] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 19:01:59] [INFO] Status — cycle 1356  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 19:02:59] [INFO] Status — cycle 1368  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 19:03:02] [INFO] ══════════════════════════════
+[2026-05-26 19:03:02] [INFO]   Bot Engine Stopping
+[2026-05-26 19:03:02] [INFO] ══════════════════════════════
+[2026-05-26 19:03:04] [INFO] Trading loop exited
+[2026-05-26 19:03:06] [INFO] ══════════════════════════════
+[2026-05-26 19:03:06] [INFO]   Bot Engine Starting
+[2026-05-26 19:03:06] [INFO] ══════════════════════════════
+[2026-05-26 19:03:06] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 19:03:06] [INFO] Trading loop active
+[2026-05-26 19:03:06] [INFO] Bot started  {"strategies":["convergence","momentum","meanReversion"],"pollMs":5000}
+[2026-05-26 19:03:06] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 19:03:18] [INFO] ══════════════════════════════════════════
+[2026-05-26 19:03:18] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 19:03:18] [INFO]   Bankroll : $1,000
+[2026-05-26 19:03:18] [INFO] ══════════════════════════════════════════
+[2026-05-26 19:03:19] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 19:03:19] [INFO] [Paper] Markets: 50
+[2026-05-26 19:03:22] [INFO] ══════════════════════════════════════════════
+[2026-05-26 19:03:22] [INFO]   PAPER TRADING — SESSION SUMMARY
+[2026-05-26 19:03:22] [INFO] ══════════════════════════════════════════════
+[2026-05-26 19:03:22] [INFO]   Starting bankroll : $1000.00
+[2026-05-26 19:03:22] [INFO]   Final bankroll    : $1000.00
+[2026-05-26 19:03:22] [INFO]   Total P&L         : +$0.00
+[2026-05-26 19:03:22] [INFO]   ROI               : 0.00%
+[2026-05-26 19:03:22] [INFO]   Max drawdown      : 0.00%
+[2026-05-26 19:03:22] [INFO]   Trades            : 0  (W:0 L:0)  WR:—%
+[2026-05-26 19:03:22] [INFO]   Avg win           : —
+[2026-05-26 19:03:22] [INFO]   Avg loss          : —
+[2026-05-26 19:03:22] [INFO]   Strategy breakdown:
+[2026-05-26 19:03:22] [INFO] ══════════════════════════════════════════════
+[2026-05-26 19:03:22] [INFO]   Session saved → C:\Users\artur\OneDrive\Escritorio\Bot_50\bot-engine\logs\paper-1779840202103.json
+[2026-05-26 19:03:25] [INFO] ══════════════════════════════
+[2026-05-26 19:03:25] [INFO]   Bot Engine Stopping
+[2026-05-26 19:03:25] [INFO] ══════════════════════════════
+[2026-05-26 19:03:26] [INFO] Trading loop exited
+[2026-05-26 19:21:26] [INFO] ══════════════════════════════════════
+[2026-05-26 19:21:26] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 19:21:26] [INFO]   POST  /api/start
+[2026-05-26 19:21:26] [INFO]   POST  /api/stop
+[2026-05-26 19:21:26] [INFO]   GET   /api/status
+[2026-05-26 19:21:26] [INFO]   GET   /api/positions
+[2026-05-26 19:21:26] [INFO]   GET   /api/trades
+[2026-05-26 19:21:26] [INFO]   GET   /api/risk
+[2026-05-26 19:21:26] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 19:21:26] [INFO] ══════════════════════════════════════
+[2026-05-26 20:36:15] [INFO] ══════════════════════════════════════
+[2026-05-26 20:36:15] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 20:36:15] [INFO]   POST  /api/start
+[2026-05-26 20:36:15] [INFO]   POST  /api/stop
+[2026-05-26 20:36:15] [INFO]   GET   /api/status
+[2026-05-26 20:36:15] [INFO]   GET   /api/positions
+[2026-05-26 20:36:15] [INFO]   GET   /api/trades
+[2026-05-26 20:36:15] [INFO]   GET   /api/risk
+[2026-05-26 20:36:15] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 20:36:15] [INFO] ══════════════════════════════════════
+[2026-05-26 20:36:35] [INFO] ══════════════════════════════════════
+[2026-05-26 20:36:35] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 20:36:35] [INFO]   POST  /api/start
+[2026-05-26 20:36:35] [INFO]   POST  /api/stop
+[2026-05-26 20:36:35] [INFO]   GET   /api/status
+[2026-05-26 20:36:35] [INFO]   GET   /api/positions
+[2026-05-26 20:36:35] [INFO]   GET   /api/trades
+[2026-05-26 20:36:35] [INFO]   GET   /api/risk
+[2026-05-26 20:36:35] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 20:36:35] [INFO] ══════════════════════════════════════
+[2026-05-26 20:36:50] [INFO] ══════════════════════════════════════════
+[2026-05-26 20:36:50] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 20:36:50] [INFO]   Bankroll : $1,000
+[2026-05-26 20:36:50] [INFO] ══════════════════════════════════════════
+[2026-05-26 20:36:50] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 20:36:50] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 20:36:50] [INFO] [Paper] Markets: 50
+[2026-05-26 20:37:45] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:38:45] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:39:45] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:40:46] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:41:01] [INFO] [Paper] Markets: 50
+[2026-05-26 20:41:46] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:42:46] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:43:46] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:44:46] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:45:16] [INFO] [Paper] Markets: 50
+[2026-05-26 20:45:51] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:46:51] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:47:51] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:48:51] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:49:28] [INFO] [Paper] Markets: 50
+[2026-05-26 20:49:53] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:50:53] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:51:53] [INFO] [Paper] cycle=180 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:52:53] [INFO] [Paper] cycle=192 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:53:38] [INFO] [Paper] Markets: 50
+[2026-05-26 20:53:40] [INFO] ══════════════════════════════
+[2026-05-26 20:53:40] [INFO]   Bot Engine Starting
+[2026-05-26 20:53:40] [INFO] ══════════════════════════════
+[2026-05-26 20:53:40] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 20:53:40] [INFO] Trading loop active
+[2026-05-26 20:53:40] [INFO] Bot started  {"strategies":["convergence","momentum","meanReversion"],"pollMs":5000}
+[2026-05-26 20:53:40] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 20:53:53] [INFO] [Paper] cycle=204 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:54:35] [INFO] Status — cycle 12  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:54:53] [INFO] [Paper] cycle=216 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:55:35] [INFO] Status — cycle 24  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:55:53] [INFO] [Paper] cycle=228 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:56:35] [INFO] Status — cycle 36  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:56:54] [INFO] [Paper] cycle=240 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:57:36] [INFO] Status — cycle 48  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:57:49] [INFO] [Paper] Markets: 50
+[2026-05-26 20:57:51] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 20:57:54] [INFO] [Paper] cycle=252 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:58:36] [INFO] Status — cycle 60  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:58:54] [INFO] [Paper] cycle=264 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 20:59:36] [INFO] Status — cycle 72  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 20:59:54] [INFO] [Paper] cycle=276 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:00:36] [INFO] Status — cycle 84  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:00:54] [INFO] [Paper] cycle=288 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:01:36] [INFO] Status — cycle 96  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:01:54] [INFO] [Paper] cycle=300 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:02:00] [INFO] [Paper] Markets: 50
+[2026-05-26 21:02:01] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 21:02:36] [INFO] Status — cycle 108  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:02:55] [INFO] [Paper] cycle=312 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:03:36] [INFO] Status — cycle 120  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:03:55] [INFO] [Paper] cycle=324 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:04:36] [INFO] Status — cycle 132  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:04:55] [INFO] [Paper] cycle=336 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:05:36] [INFO] Status — cycle 144  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:05:55] [INFO] [Paper] cycle=348 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 21:06:10] [INFO] [Paper] Markets: 50
+[2026-05-26 21:06:12] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 21:06:37] [INFO] Status — cycle 156  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 21:06:55] [INFO] [Paper] cycle=360 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:12:44] [INFO] ══════════════════════════════════════
+[2026-05-26 22:12:44] [INFO]   Bot Engine API  →  port 4000
+[2026-05-26 22:12:44] [INFO]   POST  /api/start
+[2026-05-26 22:12:44] [INFO]   POST  /api/stop
+[2026-05-26 22:12:44] [INFO]   GET   /api/status
+[2026-05-26 22:12:44] [INFO]   GET   /api/positions
+[2026-05-26 22:12:44] [INFO]   GET   /api/trades
+[2026-05-26 22:12:44] [INFO]   GET   /api/risk
+[2026-05-26 22:12:44] [INFO]   POST  /api/bankroll   { amount: number }
+[2026-05-26 22:12:44] [INFO] ══════════════════════════════════════
+[2026-05-26 22:14:38] [INFO] ══════════════════════════════════════════
+[2026-05-26 22:14:38] [INFO]   PAPER TRADING  —  no real orders sent
+[2026-05-26 22:14:38] [INFO]   Bankroll : $1,000
+[2026-05-26 22:14:38] [INFO] ══════════════════════════════════════════
+[2026-05-26 22:14:38] [INFO] Wallet initialized  {"address":"0x1f7256d888da8eE386c3edC52f4781cFc43d24b2"}
+[2026-05-26 22:14:39] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 22:14:39] [INFO] [Paper] Markets: 50
+[2026-05-26 22:15:34] [INFO] [Paper] cycle=12 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:16:20] [INFO] ══════════════════════════════
+[2026-05-26 22:16:20] [INFO]   Bot Engine Starting
+[2026-05-26 22:16:20] [INFO] ══════════════════════════════
+[2026-05-26 22:16:20] [WARN] CLOB auth failed — public-data mode only  {"error":"Request failed with status code 405"}
+[2026-05-26 22:16:20] [INFO] Trading loop active
+[2026-05-26 22:16:20] [INFO] Bot started  {"strategies":["convergence","momentum","meanReversion"],"pollMs":5000}
+[2026-05-26 22:16:20] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:16:34] [INFO] [Paper] cycle=24 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:17:16] [INFO] Status — cycle 12  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:17:34] [INFO] [Paper] cycle=36 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:18:16] [INFO] Status — cycle 24  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:18:34] [INFO] [Paper] cycle=48 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:18:49] [INFO] [Paper] Markets: 50
+[2026-05-26 22:19:16] [INFO] Status — cycle 36  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:19:34] [INFO] [Paper] cycle=60 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:20:16] [INFO] Status — cycle 48  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:20:31] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:20:34] [INFO] [Paper] cycle=72 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:21:16] [INFO] Status — cycle 60  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:21:35] [INFO] [Paper] cycle=84 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:22:16] [INFO] Status — cycle 72  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:22:35] [INFO] [Paper] cycle=96 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:23:00] [INFO] [Paper] Markets: 50
+[2026-05-26 22:23:16] [INFO] Status — cycle 84  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:23:35] [INFO] [Paper] cycle=108 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:24:16] [INFO] Status — cycle 96  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:24:35] [INFO] [Paper] cycle=120 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:24:42] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:25:17] [INFO] Status — cycle 108  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:25:35] [INFO] [Paper] cycle=132 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:26:17] [INFO] Status — cycle 120  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:26:35] [INFO] [Paper] cycle=144 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:27:11] [INFO] [Paper] Markets: 50
+[2026-05-26 22:27:17] [INFO] Status — cycle 132  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:27:36] [INFO] [Paper] cycle=156 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:28:17] [INFO] Status — cycle 144  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:28:36] [INFO] [Paper] cycle=168 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:28:52] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:29:17] [INFO] Status — cycle 156  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:29:36] [INFO] [Paper] cycle=180 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:30:17] [INFO] Status — cycle 168  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:30:36] [INFO] [Paper] cycle=192 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:31:17] [INFO] Status — cycle 180  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:31:21] [INFO] [Paper] Markets: 50
+[2026-05-26 22:31:36] [INFO] [Paper] cycle=204 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:32:18] [INFO] Status — cycle 192  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:32:36] [INFO] [Paper] cycle=216 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:33:07] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:33:22] [INFO] Status — cycle 204  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:33:36] [INFO] [Paper] cycle=228 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:34:22] [INFO] Status — cycle 216  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:34:36] [INFO] [Paper] cycle=240 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:35:22] [INFO] Status — cycle 228  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:35:32] [INFO] [Paper] Markets: 50
+[2026-05-26 22:35:37] [INFO] [Paper] cycle=252 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:36:22] [INFO] Status — cycle 240  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:36:37] [INFO] [Paper] cycle=264 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:37:17] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:37:22] [INFO] Status — cycle 252  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:37:37] [INFO] [Paper] cycle=276 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:38:22] [INFO] Status — cycle 264  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:38:37] [INFO] [Paper] cycle=288 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:39:22] [INFO] Status — cycle 276  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:39:37] [INFO] [Paper] cycle=300 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:39:42] [INFO] [Paper] Markets: 50
+[2026-05-26 22:40:22] [INFO] Status — cycle 288  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:40:37] [INFO] [Paper] cycle=312 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:41:23] [INFO] Status — cycle 300  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:41:28] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:41:38] [INFO] [Paper] cycle=324 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:42:23] [INFO] Status — cycle 312  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:42:38] [INFO] [Paper] cycle=336 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:43:23] [INFO] Status — cycle 324  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:43:38] [INFO] [Paper] cycle=348 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:43:53] [INFO] [Paper] Markets: 50
+[2026-05-26 22:44:23] [INFO] Status — cycle 336  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:44:38] [INFO] [Paper] cycle=360 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:45:23] [INFO] Status — cycle 348  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:45:38] [INFO] [Paper] cycle=372 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:45:38] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:46:23] [INFO] Status — cycle 360  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:46:38] [INFO] [Paper] cycle=384 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:47:24] [INFO] Status — cycle 372  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:47:38] [INFO] [Paper] cycle=396 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:48:03] [INFO] [Paper] Markets: 50
+[2026-05-26 22:48:24] [INFO] Status — cycle 384  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:48:39] [INFO] [Paper] cycle=408 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:49:24] [INFO] Status — cycle 396  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:49:39] [INFO] [Paper] cycle=420 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:49:49] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:50:24] [INFO] Status — cycle 408  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:50:39] [INFO] [Paper] cycle=432 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:51:24] [INFO] Status — cycle 420  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:51:39] [INFO] [Paper] cycle=444 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:52:14] [INFO] [Paper] Markets: 50
+[2026-05-26 22:52:24] [INFO] Status — cycle 432  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:52:39] [INFO] [Paper] cycle=456 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:53:24] [INFO] Status — cycle 444  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:53:39] [INFO] [Paper] cycle=468 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:54:00] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:54:25] [INFO] Status — cycle 456  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:54:39] [INFO] [Paper] cycle=480 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:55:25] [INFO] Status — cycle 468  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:55:39] [INFO] [Paper] cycle=492 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:56:24] [INFO] [Paper] Markets: 50
+[2026-05-26 22:56:25] [INFO] Status — cycle 480  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:56:40] [INFO] [Paper] cycle=504 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:57:25] [INFO] Status — cycle 492  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:57:40] [INFO] [Paper] cycle=516 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:58:13] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 22:58:28] [INFO] Status — cycle 504  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:58:40] [INFO] [Paper] cycle=528 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 22:59:28] [INFO] Status — cycle 516  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 22:59:40] [INFO] [Paper] cycle=540 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:00:28] [INFO] Status — cycle 528  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:00:35] [INFO] [Paper] Markets: 50
+[2026-05-26 23:00:40] [INFO] [Paper] cycle=552 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:01:28] [INFO] Status — cycle 540  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:01:40] [INFO] [Paper] cycle=564 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:02:24] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:02:29] [INFO] Status — cycle 552  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:02:40] [INFO] [Paper] cycle=576 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:03:29] [INFO] Status — cycle 564  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:03:40] [INFO] [Paper] cycle=588 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:04:29] [INFO] Status — cycle 576  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:04:41] [INFO] [Paper] cycle=600 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:04:46] [INFO] [Paper] Markets: 50
+[2026-05-26 23:05:29] [INFO] Status — cycle 588  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:05:41] [INFO] [Paper] cycle=612 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:06:29] [INFO] Status — cycle 600  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:06:34] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:06:41] [INFO] [Paper] cycle=624 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:07:29] [INFO] Status — cycle 612  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:07:41] [INFO] [Paper] cycle=636 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:08:30] [INFO] Status — cycle 624  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:08:41] [INFO] [Paper] cycle=648 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:08:56] [INFO] [Paper] Markets: 50
+[2026-05-26 23:09:30] [INFO] Status — cycle 636  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:09:41] [INFO] [Paper] cycle=660 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:10:30] [INFO] Status — cycle 648  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:10:41] [INFO] [Paper] cycle=672 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:10:45] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:11:30] [INFO] Status — cycle 660  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:11:41] [INFO] [Paper] cycle=684 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:12:30] [INFO] Status — cycle 672  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:12:42] [INFO] [Paper] cycle=696 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:13:07] [INFO] [Paper] Markets: 50
+[2026-05-26 23:13:30] [INFO] Status — cycle 684  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:13:42] [INFO] [Paper] cycle=708 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:14:30] [INFO] Status — cycle 696  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:14:42] [INFO] [Paper] cycle=720 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:14:58] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:15:33] [INFO] Status — cycle 708  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:15:42] [INFO] [Paper] cycle=732 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:16:33] [INFO] Status — cycle 720  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:16:42] [INFO] [Paper] cycle=744 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:17:17] [INFO] [Paper] Markets: 50
+[2026-05-26 23:17:33] [INFO] Status — cycle 732  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:17:42] [INFO] [Paper] cycle=756 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:18:33] [INFO] Status — cycle 744  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:18:43] [INFO] [Paper] cycle=768 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:19:16] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:19:41] [INFO] Status — cycle 756  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:19:43] [INFO] [Paper] cycle=780 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:20:41] [INFO] Status — cycle 768  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:20:43] [INFO] [Paper] cycle=792 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:21:28] [INFO] [Paper] Markets: 50
+[2026-05-26 23:21:41] [INFO] Status — cycle 780  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:21:43] [INFO] [Paper] cycle=804 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:22:41] [INFO] Status — cycle 792  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:22:43] [INFO] [Paper] cycle=816 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:23:29] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:23:43] [INFO] [Paper] cycle=828 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:23:44] [INFO] Status — cycle 804  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:24:43] [INFO] [Paper] cycle=840 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:24:44] [INFO] Status — cycle 816  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:25:43] [INFO] [Paper] Markets: 50
+[2026-05-26 23:25:44] [INFO] Status — cycle 828  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:25:48] [INFO] [Paper] cycle=852 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:26:45] [INFO] Status — cycle 840  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:26:48] [INFO] [Paper] cycle=864 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:27:40] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:27:45] [INFO] Status — cycle 852  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:27:48] [INFO] [Paper] cycle=876 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:28:45] [INFO] Status — cycle 864  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:28:48] [INFO] [Paper] cycle=888 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:29:45] [INFO] Status — cycle 876  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:29:48] [INFO] [Paper] cycle=900 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:29:53] [INFO] [Paper] Markets: 50
+[2026-05-26 23:30:45] [INFO] Status — cycle 888  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:30:48] [INFO] [Paper] cycle=912 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:31:45] [INFO] Status — cycle 900  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:31:48] [INFO] [Paper] cycle=924 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:31:51] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:32:46] [INFO] Status — cycle 912  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:32:49] [INFO] [Paper] cycle=936 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:33:46] [INFO] Status — cycle 924  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:33:49] [INFO] [Paper] cycle=948 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:34:04] [INFO] [Paper] Markets: 50
+[2026-05-26 23:34:46] [INFO] Status — cycle 936  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:34:49] [INFO] [Paper] cycle=960 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:35:46] [INFO] Status — cycle 948  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:35:49] [INFO] [Paper] cycle=972 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:36:01] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:36:46] [INFO] Status — cycle 960  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:36:49] [INFO] [Paper] cycle=984 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:37:46] [INFO] Status — cycle 972  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:37:49] [INFO] [Paper] cycle=996 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:38:14] [INFO] [Paper] Markets: 50
+[2026-05-26 23:38:46] [INFO] Status — cycle 984  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:38:49] [INFO] [Paper] cycle=1008 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:39:47] [INFO] Status — cycle 996  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:39:50] [INFO] [Paper] cycle=1020 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:40:16] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:40:50] [INFO] [Paper] cycle=1032 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:40:51] [INFO] Status — cycle 1008  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:41:50] [INFO] [Paper] cycle=1044 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:41:51] [INFO] Status — cycle 1020  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:42:28] [INFO] [Paper] Markets: 50
+[2026-05-26 23:42:51] [INFO] Status — cycle 1032  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:42:53] [INFO] [Paper] cycle=1056 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:43:52] [INFO] Status — cycle 1044  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:43:53] [INFO] [Paper] cycle=1068 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:44:27] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:44:52] [INFO] Status — cycle 1056  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:44:53] [INFO] [Paper] cycle=1080 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:45:52] [INFO] Status — cycle 1068  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:45:54] [INFO] [Paper] cycle=1092 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:46:42] [INFO] [Paper] Markets: 50
+[2026-05-26 23:46:52] [INFO] Status — cycle 1080  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:46:57] [INFO] [Paper] cycle=1104 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:47:52] [INFO] Status — cycle 1092  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:47:57] [INFO] [Paper] cycle=1116 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:48:37] [INFO] Markets refreshed  {"count":50}
+[2026-05-26 23:48:52] [INFO] Status — cycle 1104  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:48:57] [INFO] [Paper] cycle=1128 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:49:52] [INFO] Status — cycle 1116  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:49:57] [INFO] [Paper] cycle=1140 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:50:52] [INFO] [Paper] Markets: 50
+[2026-05-26 23:50:53] [INFO] Status — cycle 1128  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:50:57] [INFO] [Paper] cycle=1152 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:51:53] [INFO] Status — cycle 1140  {"markets":50,"open":0,"dailyPnL":"$0.00","exposure":"$0.00","bankroll":"$1000.00"}
+[2026-05-26 23:51:57] [INFO] [Paper] cycle=1164 bankroll=$1000.00 dailyPnL=+$0.00 totalPnL=+$0.00 ROI=0.00% WR=—% open=0
+[2026-05-26 23:52:10] [INFO] ══════════════════════════════════════════════
+[2026-05-26 23:52:10] [INFO]   PAPER TRADING — SESSION SUMMARY
+[2026-05-26 23:52:10] [INFO] ══════════════════════════════════════════════
+[2026-05-26 23:52:10] [INFO]   Starting bankroll : $1000.00
+[2026-05-26 23:52:10] [INFO]   Final bankroll    : $1000.00
+[2026-05-26 23:52:10] [INFO]   Total P&L         : +$0.00
+[2026-05-26 23:52:10] [INFO]   ROI               : 0.00%
+[2026-05-26 23:52:10] [INFO]   Max drawdown      : 0.00%
+[2026-05-26 23:52:10] [INFO]   Trades            : 0  (W:0 L:0)  WR:—%
+[2026-05-26 23:52:10] [INFO]   Avg win           : —
+[2026-05-26 23:52:10] [INFO]   Avg loss          : —
+[2026-05-26 23:52:10] [INFO]   Strategy breakdown:
+[2026-05-26 23:52:10] [INFO] ══════════════════════════════════════════════
+[2026-05-26 23:52:10] [INFO]   Session saved → C:\Users\artur\OneDrive\Escritorio\Bot_50\bot-engine\logs\paper-1779857530096.json
+[2026-05-26 23:52:12] [INFO] ══════════════════════════════
+[2026-05-26 23:52:12] [INFO]   Bot Engine Stopping
+[2026-05-26 23:52:12] [INFO] ══════════════════════════════
+[2026-05-26 23:52:13] [INFO] Trading loop exited

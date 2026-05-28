@@ -1,0 +1,32 @@
+{
+  "running": false,
+  "startingBankroll": 1000,
+  "bankroll": 1000,
+  "dailyPnL": 0,
+  "totalPnL": 0,
+  "roi": 0,
+  "peakBankroll": 1000,
+  "maxDrawdown": 0,
+  "openPositions": [],
+  "openExposure": 0,
+  "closedTrades": [],
+  "cycleCount": 1,
+  "marketsTracked": 50,
+  "tradesTotal": 0,
+  "tradesWon": 0,
+  "tradesLost": 0,
+  "winRate": 0,
+  "losingStreak": 0,
+  "inCooldown": false,
+  "signalsGenerated": 0,
+  "signalsRejected": 0,
+  "byStrategy": {},
+  "nextWindow": {
+    "marketId": "0x522402b339695a5c11d6faac2723822ef40f513569c54e8df12e043d78f687c5",
+    "question": "Avalanche vs. Golden Knights",
+    "hoursToExpiry": 0.94386,
+    "endDate": "2026-05-27T01:00:00Z"
+  },
+  "startedAt": "2026-05-27T00:03:19.068Z",
+  "uptimeSeconds": 3
+}

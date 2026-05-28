@@ -1,0 +1,32 @@
+{
+  "running": false,
+  "startingBankroll": 1000,
+  "bankroll": 1000,
+  "dailyPnL": 0,
+  "totalPnL": 0,
+  "roi": 0,
+  "peakBankroll": 1000,
+  "maxDrawdown": 0,
+  "openPositions": [],
+  "openExposure": 0,
+  "closedTrades": [],
+  "cycleCount": 155,
+  "marketsTracked": 50,
+  "tradesTotal": 0,
+  "tradesWon": 0,
+  "tradesLost": 0,
+  "winRate": 0,
+  "losingStreak": 0,
+  "inCooldown": false,
+  "signalsGenerated": 0,
+  "signalsRejected": 0,
+  "byStrategy": {},
+  "nextWindow": {
+    "marketId": "0xf22b269295bab9d78f537fdfb79cda12607d65f226c26ad95ab22605f6ff4c52",
+    "question": "LoL: Dplus KIA vs Hanwha Life Esports (BO5) - Esports World Cup Korea Qualifier Playoffs",
+    "hoursToExpiry": 5.5462625,
+    "endDate": "2026-05-26T13:00:00Z"
+  },
+  "startedAt": "2026-05-26T07:14:07.669Z",
+  "uptimeSeconds": 785
+}

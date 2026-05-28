@@ -1,0 +1,32 @@
+{
+  "running": false,
+  "startingBankroll": 1000,
+  "bankroll": 1000,
+  "dailyPnL": 0,
+  "totalPnL": 0,
+  "roi": 0,
+  "peakBankroll": 1000,
+  "maxDrawdown": 0,
+  "openPositions": [],
+  "openExposure": 0,
+  "closedTrades": [],
+  "cycleCount": 583,
+  "marketsTracked": 50,
+  "tradesTotal": 0,
+  "tradesWon": 0,
+  "tradesLost": 0,
+  "winRate": 0,
+  "losingStreak": 0,
+  "inCooldown": false,
+  "signalsGenerated": 0,
+  "signalsRejected": 0,
+  "byStrategy": {},
+  "nextWindow": {
+    "marketId": "0xb8724de28f0dcdb71b55abc89f54a5788f7d7fc364160ec6a45b941d5c332988",
+    "question": "Spurs vs. Thunder",
+    "hoursToExpiry": 2.3456566666666667,
+    "endDate": "2026-05-27T00:30:00Z"
+  },
+  "startedAt": "2026-05-26T21:20:33.330Z",
+  "uptimeSeconds": 2922
+}

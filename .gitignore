@@ -1,0 +1,6 @@
+
+node_modules/
+
+dashboard/.next/
+dashboard/node_modules/
+bot-engine/node_modules/
