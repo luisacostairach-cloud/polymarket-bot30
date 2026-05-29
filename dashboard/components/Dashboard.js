@@ -43,7 +43,9 @@ export default function Dashboard() {
     setIsToggling(true)
     try {
       const endpoint = status?.running ? '/api/stop' : '/api/start'
-      await fetch(endpoint, { method: 'POST' })
+      await fetch(`${process.env.BACKEND_URL}${endpoint}`, {
+  method: 'POST'
+})
       // Revalidate immediately then after 1s for the state to propagate
       await mutateStatus()
       setTimeout(() => mutateStatus(), 1000)
